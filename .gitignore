@@ -1,0 +1,10 @@
+build/
+session_*/
+*.o
+*.obj
+*.exe
+.DS_Store
+.vscode/
+.idea/
+CMakeFiles/
+CMakeCache.txt
